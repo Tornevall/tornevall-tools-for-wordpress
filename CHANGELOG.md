@@ -4,6 +4,10 @@ All notable changes to Tornevall Tools for WordPress are documented here.
 
 ## [Unreleased]
 
+### Maintenance
+
+- Configure Dependabot for github-actions and add private vulnerability reporting guidance. No runtime or release version changed. [#35](https://github.com/Tornevall/tornevall-tools-for-wordpress/issues/35)
+
 ### Added
 
 - Added editing for existing Tools guestbooks directly from **Tornevall Tools -> Guestbook connection**, including name, slug, theme, site URL, language, description and active/hosted state. The selected local guestbook slug is refreshed after a successful update. Tracked in #30.
