@@ -6,7 +6,7 @@ All notable changes to Tornevall Tools for WordPress are documented here.
 
 ### Maintenance
 
-- Configure Dependabot for github-actions and add private vulnerability reporting guidance. No runtime or release version changed. [#35](https://github.com/Tornevall/tornevall-tools-for-wordpress/issues/35)
+- Configure Dependabot for grouped GitHub Actions security updates, with routine version-update pull requests disabled, and add private vulnerability reporting guidance. No runtime or release version changed. [#35](https://github.com/Tornevall/tornevall-tools-for-wordpress/issues/35)
 
 ### Added
 
